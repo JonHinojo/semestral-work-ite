@@ -71,7 +71,7 @@ The tests are written with unittest. To run all of them:
 python test_main.py
 ```
 
-The test plan, with the reasons for each test case, is in docs/tests.md.
+The test plan, with the reasons for each test case, is in [docs/tests.md](docs/tests.md).
 
 ## Limitations
 
